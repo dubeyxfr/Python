@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+*.pyc
+https://github.com/chicobyte/ValentineD.git
